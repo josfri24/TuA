@@ -1,6 +1,6 @@
 # TA-Zeit – Zeiterfassung T und A Autoshop
 
-Web-Version von **TA-Zeit** (aktuell V1.3) für GitHub Pages.
+Web-Version von **TA-Zeit** (aktuell V1.4) für GitHub Pages.
 
 Adresse nach Aktivierung von GitHub Pages: https://josfri24.github.io/TuA/
 
